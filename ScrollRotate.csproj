@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <AssemblyName>ScrollRotatePlugin</AssemblyName>
+    <RootNamespace>Dust.ScrollRotate</RootNamespace>
+    <LangVersion>6</LangVersion>
+    <Optimize>true</Optimize>
+    <Nullable>disable</Nullable>
+  </PropertyGroup>
+  <PropertyGroup>
+    <SpaceEngineersDir Condition="'$(SpaceEngineersDir)'==''">C:\Program Files (x86)\Steam\steamapps\common\SpaceEngineers</SpaceEngineersDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Sandbox.Game"><HintPath>$(SpaceEngineersDir)\Bin64\Sandbox.Game.dll</HintPath></Reference>
+    <Reference Include="Sandbox.Common"><HintPath>$(SpaceEngineersDir)\Bin64\Sandbox.Common.dll</HintPath></Reference>
+    <Reference Include="SpaceEngineers.Game"><HintPath>$(SpaceEngineersDir)\Bin64\SpaceEngineers.Game.dll</HintPath></Reference>
+    <Reference Include="VRage"><HintPath>$(SpaceEngineersDir)\Bin64\VRage.dll</HintPath></Reference>
+    <Reference Include="VRage.Game"><HintPath>$(SpaceEngineersDir)\Bin64\VRage.Game.dll</HintPath></Reference>
+    <Reference Include="VRage.Library"><HintPath>$(SpaceEngineersDir)\Bin64\VRage.Library.dll</HintPath></Reference>
+  </ItemGroup>
+</Project>
